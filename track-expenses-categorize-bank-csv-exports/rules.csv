@@ -1,0 +1,29 @@
+pattern,category,group
+PAYMENT THANK YOU,Card payment,Transfer
+CITI CARD AUTOPAY,Card payment,Transfer
+TRANSFER TO SAV,Savings,Transfer
+STRIPE TRANSFER,Client income,Income
+PAYROLL,Salary,Income
+OAKVIEW PROPERTIES,Rent,Personal
+PG&E,Utilities,Personal
+COMCAST,Utilities,Personal
+UBER *EATS,Dining out,Personal
+UBER,Transport,Personal
+SHELL OIL,Transport,Personal
+CHEVRON,Transport,Personal
+DELTA AIR,Travel,Business
+BLUE BOTTLE,Dining out,Personal
+APPLEBEES,Dining out,Personal
+APPLE.COM,Subscriptions,Personal
+NETFLIX,Subscriptions,Personal
+SPOTIFY,Subscriptions,Personal
+TRADER JOE,Groceries,Personal
+WHOLE FOODS,Groceries,Personal
+SAFEWAY,Groceries,Personal
+ADOBE,Software,Business
+GITHUB,Software,Business
+ZOOM.US,Software,Business
+WEWORK,Coworking,Business
+AMZN MKTP,Shopping,Personal
+CVS/PHARMACY,Health,Personal
+ATM WITHDRAWAL,Cash,Personal
