@@ -60,6 +60,8 @@ Then open any folder and follow its README.
 | 2027-03-30 | Compare Two Folders in Python and Copy Only What Changed (Safe Sync, Dry Run) *(premieres 2027-03-30)* | [`compare-two-folders-and-copy-only/`](compare-two-folders-and-copy-only/) |
 | 2027-04-02 | Add Watermarks, Page Numbers and Stamps to PDFs with Python (pypdf + fpdf2) *(premieres 2027-04-02)* | [`add-watermarks-page-numbers-and-stamps/`](add-watermarks-page-numbers-and-stamps/) |
 | 2027-04-06 | Watch a Folder in Python and Process New Files Automatically (No Extra Libraries) *(premieres 2027-04-06)* | [`watch-a-folder-and-process-new/`](watch-a-folder-and-process-new/) |
+| 2027-04-09 | Generate QR Code Labels for Assets and Inventory from a Spreadsheet with Python *(premieres 2027-04-09)* | [`generate-qr-code-labels-for-assets/`](generate-qr-code-labels-for-assets/) |
+| 2027-04-13 | Sales Commission Calculator in Python: Tiers, Caps and Excel Payout Report *(premieres 2027-04-13)* | [`sales-commission-calculator-with-tiers-and/`](sales-commission-calculator-with-tiers-and/) |
 
 ## License
 
