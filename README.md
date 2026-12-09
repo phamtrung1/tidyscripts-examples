@@ -25,7 +25,7 @@ Then open any folder and follow its README.
 | 2026-11-27 | [Organize a Messy Downloads Folder Automatically with Python (pathlib, with Undo)](https://www.youtube.com/watch?v=TGNssYDxQkk) | [`organize-downloads/`](organize-downloads/) |
 | 2026-12-01 | [Merge, Split and Extract Text from PDFs with Python (pypdf) — Invoices to CSV](https://www.youtube.com/watch?v=T-rEExsX9k4) | [`pdf-merge-split-extract/`](pdf-merge-split-extract/) |
 | 2026-12-04 | [Split One Big Excel File into a File per Customer with Python (pandas + openpyxl)](https://www.youtube.com/watch?v=46CuLfMa8es) | [`split-excel-by-customer/`](split-excel-by-customer/) |
-| 2026-12-08 | Back Up Important Folders Automatically with Python: Snapshots, Verify and Restore *(premieres 2026-12-08)* | [`backup-folders/`](backup-folders/) |
+| 2026-12-08 | [Back Up Important Folders Automatically with Python: Snapshots, Verify and Restore](https://www.youtube.com/watch?v=Ec64lLlOTS8) | [`backup-folders/`](backup-folders/) |
 | 2026-12-11 | Compare Two Excel Files and Highlight Every Change with Python (pandas + openpyxl) *(premieres 2026-12-11)* | [`compare-excel-files/`](compare-excel-files/) |
 | 2026-12-15 | Find Duplicate Files on Your Computer with Python (Safely — Nothing Gets Deleted) *(premieres 2026-12-15)* | [`find-duplicate-files/`](find-duplicate-files/) |
 | 2026-12-18 | VLOOKUP vs pandas merge: Join Spreadsheets Without Silent Errors (Python) *(premieres 2026-12-18)* | [`vlookup-vs-merge/`](vlookup-vs-merge/) |
