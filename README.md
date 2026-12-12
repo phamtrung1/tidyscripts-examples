@@ -66,3 +66,5 @@ Then open any folder and follow its README.
 ## License
 
 MIT. Use the code at work, change it, share it. A link back to the channel is appreciated.
+
+[Privacy policy](privacy.md) for the channel's upload tool.
