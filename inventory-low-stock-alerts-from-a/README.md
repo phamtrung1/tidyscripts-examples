@@ -1,6 +1,6 @@
 # Inventory Low-Stock Alerts from a Spreadsheet with Python (pandas + openpyxl)
 
-▶ **Video:** https://www.youtube.com/watch?v=ccPsPjPAPqU (published 2027-01-15)
+▶ **Video:** https://www.youtube.com/watch?v=ccPsPjPAPqU (published 2026-12-18)
 
 If your stock lives in a spreadsheet, the usual way to find out something ran out is a customer asking for it. In this video we write a short Python script that reads the stock sheet, cleans the numbers people type by hand, works out how many days each item will last, and flags anything out of stock, below its reorder point, or impossible to judge. It writes a colour-coded Excel file, drafts an alert email only for items that are new since the last run, and stays quiet when nothing has changed. The workbook is synthetic, so you can rebuild it and reproduce every number on screen.
 
@@ -33,4 +33,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [smtplib (for actually sending the email)](https://docs.python.org/3/library/smtplib.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

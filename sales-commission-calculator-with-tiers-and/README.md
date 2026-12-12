@@ -1,6 +1,6 @@
 # Sales Commission Calculator in Python: Tiers, Caps and Excel Payout Report
 
-▶ **Video:** https://www.youtube.com/watch?v=1z46LshJsKY (published 2027-03-03)
+▶ **Video:** https://www.youtube.com/watch?v=1z46LshJsKY (published 2026-12-24)
 
 Commission spreadsheets break in quiet ways: a tier formula that pays the new rate on every dollar, a refund nobody netted out, a cap that lives in someone's head. In this video we build a small Python calculator with pandas that nets refunds, applies marginal tiers against each rep's quota, enforces a payout cap and writes an Excel payout report. We also test it against hand-calculated cases and show the cliff bug that naive tier logic creates. The data is synthetic (fixed seed) and every number on screen comes from the real run. The plan itself (rates, bands, cap) is an example, not advice for your compensation plan.
 
@@ -30,4 +30,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [openpyxl documentation](https://openpyxl.readthedocs.io/en/stable/)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

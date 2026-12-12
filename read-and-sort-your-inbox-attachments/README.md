@@ -1,6 +1,6 @@
 # Download Email Attachments with Python: Sort Invoices from Your Inbox Automatically (IMAP)
 
-▶ **Video:** https://www.youtube.com/watch?v=oWKAiGDAuS0 (published 2027-01-22)
+▶ **Video:** https://www.youtube.com/watch?v=oWKAiGDAuS0 (published 2026-12-19)
 
 If vendor invoices arrive by email, someone has to open every message, download the PDF and file it in the right place. In this video we write a standard-library Python script that logs in over IMAP, opens the inbox read-only, finds the real attachments (not the logos), cleans unsafe file names, blocks unexpected file types, skips exact duplicates and files everything into vendor and month folders with a CSV log. A state file makes it safe to run every day. The demo runs against a tiny local IMAP server with synthetic emails (fixed seed, invented vendors), so every number on screen is reproducible and no real mailbox is touched. We also cover the real limitations: app passwords and OAuth, spoofed senders, and what hash-based duplicate detection cannot catch.
 
@@ -34,4 +34,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [hashlib — secure hashes](https://docs.python.org/3/library/hashlib.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

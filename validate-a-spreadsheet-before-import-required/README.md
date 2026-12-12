@@ -1,6 +1,6 @@
 # Validate Excel Data with Python Before You Import It (pandas)
 
-▶ **Video:** https://www.youtube.com/watch?v=SaJ99XZy1sE (published 2027-02-05)
+▶ **Video:** https://www.youtube.com/watch?v=SaJ99XZy1sE (published 2026-12-21)
 
 Before you import a spreadsheet into a CRM, accounting tool or database, check it. In this video we write a short Python validator with pandas that tests required fields, types, allowed values and duplicate IDs, then prints a summary and saves an Excel error report with the row, column and value of every problem. The data is synthetic (fixed seed) so you can reproduce every number shown.
 
@@ -27,4 +27,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [openpyxl documentation](https://openpyxl.readthedocs.io/en/stable/)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

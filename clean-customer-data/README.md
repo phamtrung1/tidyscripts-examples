@@ -1,6 +1,6 @@
 # Clean Messy Names, Phone Numbers and Emails with Python (pandas) — and Know What to Flag
 
-▶ **Video:** https://www.youtube.com/watch?v=wr0XFcxMk3Y (published 2026-12-23)
+▶ **Video:** https://www.youtube.com/watch?v=wr0XFcxMk3Y (published 2026-12-14)
 
 A customer list merged from three sources has names in every case and order, phone numbers in six formats, emails with stray spaces and capitals, a test record, and duplicates. In this video we clean it with pandas: normalise names without destroying names like McAllister or Van der Berg, convert phones to one format, standardise and validate emails, remove duplicates, and send anything uncertain to a review file instead of guessing. We also hit two real gotchas on camera: pandas silently reading the text 'n/a' as missing, and a name rule that broke 'Van der Berg'. All people in the demo are fictional; every result on screen is the real output.
 
@@ -27,4 +27,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [Python re module](https://docs.python.org/3/library/re.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

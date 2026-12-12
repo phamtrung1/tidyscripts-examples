@@ -1,6 +1,6 @@
 # Generate 50 Word Documents from a Template with Python (No Word Needed)
 
-▶ **Video:** https://www.youtube.com/watch?v=X_KO7Tf3fYo (published 2027-01-11)
+▶ **Video:** https://www.youtube.com/watch?v=X_KO7Tf3fYo (published 2026-12-17)
 
 Offer letters, certificates and contracts usually start as one Word template and a spreadsheet of names. In this video we write a short Python script that fills a {{placeholder}} template once for every spreadsheet row and saves one .docx per person: 50 letters from 52 rows, with the 2 incomplete rows skipped and logged. Along the way we open up a .docx to see what it really is (a zip of XML files), deal with the two classic traps, placeholders that Word splits into pieces and characters like & that break the file, refuse to run when the template contains a misspelled placeholder, and re-open every finished letter to check it against the spreadsheet. We build and fill the Word files with Python's standard library rather than python-docx; python-docx is the better tool when you need to add tables or change styles. The template and the people are synthetic (fixed seed), so you can reproduce every number shown. Limitations covered: formatting inside a placeholder, text boxes, tracked changes, and PDF conversion.
 
@@ -34,4 +34,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [python-docx documentation (alternative for tables and styles)](https://python-docx.readthedocs.io/en/latest/)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

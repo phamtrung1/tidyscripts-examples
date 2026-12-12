@@ -1,6 +1,6 @@
 # Bulk Rename Files with Python: Dates, Numbering, Dry Run and Undo (pathlib)
 
-▶ **Video:** https://www.youtube.com/watch?v=I3JaSYOr6NM (published 2027-01-01)
+▶ **Video:** https://www.youtube.com/watch?v=I3JaSYOr6NM (published 2026-12-16)
 
 Scan 1, Scan 10, Scan 2. Dates written three different ways. 'Budget FINAL (2)'. In this video we bulk rename a messy folder with Python and pathlib: turn any date in the name into ISO format at the front, zero-pad numbers so files sort correctly, lowercase everything, and refuse to overwrite anything. The script does a dry run by default, only renames with --apply, and writes an undo log so every rename can be reversed with one command. We hit two real gotchas on camera: sorted() putting Scan 10 before Scan 2, and the Mac's case-insensitive file system making photo.jpg 'already exist' when only photo.JPG does. Every result on screen is the real output.
 
@@ -31,4 +31,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [ISO 8601 date format (overview)](https://www.iso.org/iso-8601-date-and-time-format.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

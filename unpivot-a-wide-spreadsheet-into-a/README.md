@@ -1,6 +1,6 @@
 # Unpivot a Wide Spreadsheet into a Tidy Table with pandas melt
 
-▶ **Video:** https://www.youtube.com/watch?v=ErpZRnJpfsE (published 2027-02-10)
+▶ **Video:** https://www.youtube.com/watch?v=ErpZRnJpfsE (published 2026-12-21)
 
 Reports often arrive wide: one row per store and one column per month, with a Total column and a Total row bolted on. That layout is fine to read but awkward to filter, group or chart. In this video we use pandas melt to unpivot a wide Excel sheet into a tidy table with one row per store and month, check that no money was lost on the way, deal with blank and text cells, and pivot back to prove the round trip. The data is synthetic (generated with a fixed seed) so you can reproduce every number shown.
 
@@ -28,4 +28,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [pandas user guide: Reshaping and pivot tables](https://pandas.pydata.org/docs/user_guide/reshaping.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

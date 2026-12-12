@@ -1,6 +1,6 @@
 # Fix Dates Excel Got Wrong: Mixed Formats, Serial Numbers and Text Dates
 
-▶ **Video:** https://www.youtube.com/watch?v=V52sAILxDMc (published 2027-02-03)
+▶ **Video:** https://www.youtube.com/watch?v=V52sAILxDMc (published 2026-12-20)
 
 You import a spreadsheet and the date column is a mix of real dates, five-digit numbers like 45550, and text in half a dozen formats. In this video we look at exactly what is inside such a column, see what a quick pandas conversion gets wrong, and then write a small openpyxl script that turns every kind of date into a real Excel date and sets aside the cells it cannot read. The data is synthetic (fixed seed) and every number on screen comes from a real run, including a check against an answer key.
 
@@ -28,4 +28,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [Microsoft: DATE function and how Excel stores dates as serial numbers](https://support.microsoft.com/en-us/office/date-function-e36c0c8c-4104-49da-ab83-82328b832349)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

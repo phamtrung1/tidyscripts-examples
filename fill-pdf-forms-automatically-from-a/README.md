@@ -1,6 +1,6 @@
 # Fill PDF Forms Automatically from a Spreadsheet with Python (pypdf)
 
-▶ **Video:** https://www.youtube.com/watch?v=nQQJpqBBxSc (published 2027-01-08)
+▶ **Video:** https://www.youtube.com/watch?v=nQQJpqBBxSc (published 2026-12-17)
 
 Typing the same spreadsheet rows into the same PDF form, one copy per person, is slow and easy to get wrong. In this video we use pandas and pypdf to fill one copy of a fillable PDF form for every row of an Excel sheet. We start by listing the form's real field names, map spreadsheet columns to them, skip rows with missing required data, flag text that is too long for its box, read every finished PDF back to check it, and finally flatten a form so the values can no longer be edited. We also cover a common snag: employee IDs that lose their leading zeros. The form and the spreadsheet are synthetic (generated with a fixed seed), so you can reproduce every number shown. Limitations covered: XFA forms, checkboxes, non-Latin characters and signatures.
 
@@ -33,4 +33,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [PDF 32000-1:2008, section 12.7 Interactive Forms (Adobe)](https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

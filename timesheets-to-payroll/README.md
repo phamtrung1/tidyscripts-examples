@@ -1,6 +1,6 @@
 # Timesheets to Payroll with Python (pandas): Hours, Night Shifts and Weekly Overtime
 
-▶ **Video:** https://www.youtube.com/watch?v=BCIsmDRyvBA (published 2026-12-30)
+▶ **Video:** https://www.youtube.com/watch?v=BCIsmDRyvBA (published 2026-12-15)
 
 A clock-in export for six people over a two-week pay period: times in two different formats, a night shift that ends after midnight, someone who forgot to clock out, and an employee with a 55-hour week followed by a 25-hour week. In this video we turn it into a payroll summary with pandas: parse both time formats, handle shifts past midnight, subtract breaks, group by workweek, split regular and overtime hours, and send incomplete shifts to a review file instead of guessing. We show two real gotchas on camera: a night shift that comes out as minus 16 hours, and overtime that disappears if you count the pay period instead of each week. All people in the demo are fictional; every result on screen is the real output. This is a calculation tutorial, not legal or payroll advice: overtime rules differ by country and state.
 
@@ -28,4 +28,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [pandas.Series.dt.to_period](https://pandas.pydata.org/docs/reference/api/pandas.Series.dt.to_period.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

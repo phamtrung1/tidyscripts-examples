@@ -1,6 +1,6 @@
 # Batch Resize Images in Python: Resize, Rename and Compress 240 Photos (Pillow)
 
-▶ **Video:** https://www.youtube.com/watch?v=fJ2v39pKvpE (published 2027-01-13)
+▶ **Video:** https://www.youtube.com/watch?v=fJ2v39pKvpE (published 2026-12-17)
 
 A folder of product photos straight from a phone or camera is too big for the web, mixed in format, and named IMG_4821. In this video we write one Python script with Pillow that turns every image the right way up, shrinks it to a maximum size without ever upscaling, puts transparent PNG backgrounds on white, saves a compressed JPEG, and renames it from a products spreadsheet by SKU and product name. Unreadable files are logged instead of crashing the run, and a second script re-opens every output to check it. The photos are synthetic (generated with a fixed seed), and every result on screen is the real output of the run.
 
@@ -33,4 +33,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [csv module](https://docs.python.org/3/library/csv.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

@@ -1,6 +1,6 @@
 # Build an Excel Dashboard with Python: Pivot Tables, Charts and KPIs (pandas + openpyxl)
 
-▶ **Video:** https://www.youtube.com/watch?v=Il4vcO7SmME (published 2027-01-29)
+▶ **Video:** https://www.youtube.com/watch?v=Il4vcO7SmME (published 2026-12-20)
 
 Every month someone rebuilds the same Excel dashboard: refresh the pivot tables, fix the chart ranges, format the numbers. In this video we generate the whole thing with Python: pandas pivot tables for revenue by region and by month, KPI cells, a bar chart and a line chart created with openpyxl, number formats, and a data sheet with a filter and a frozen header row. We hit two real gotchas on camera: pandas pivot_table averaging instead of summing by default, and a 'grand total' row that would wreck the chart if it is included in the range. All sales in the demo are fictional; every number on screen is the real output.
 
@@ -28,4 +28,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [openpyxl: Worksheet freeze_panes and auto_filter](https://openpyxl.readthedocs.io/en/stable/api/openpyxl.worksheet.worksheet.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

@@ -29,4 +29,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [Tesseract OCR](https://github.com/tesseract-ocr/tesseract)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

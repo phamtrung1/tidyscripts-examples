@@ -1,6 +1,6 @@
 # VLOOKUP vs pandas merge: Join Spreadsheets Without Silent Errors (Python)
 
-▶ **Video:** https://www.youtube.com/watch?v=HZtovgGmq1M (published 2026-12-16)
+▶ **Video:** https://www.youtube.com/watch?v=HZtovgGmq1M (published 2026-12-13)
 
 Looking up customer details for a list of orders is the classic VLOOKUP job, and it has two quiet failure modes: a duplicate key in the lookup table, and keys that look the same but are not, like a trailing space. In this video we reproduce both with real data, see how a careless pandas merge can inflate totals by more than 20 percent, and then build a safe merge that cleans the keys, resolves duplicates on purpose, refuses to run if the lookup table is ambiguous, and reports every order it could not match. The data is synthetic; the VLOOKUP behaviour is simulated in Python and labelled as such; every result on screen is the real output.
 
@@ -27,4 +27,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [pandas string methods (str.strip, str.upper)](https://pandas.pydata.org/docs/user_guide/text.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

@@ -1,6 +1,6 @@
 # Find and Replace Text Across 100 Word Documents with Python (Safely, No Extra Libraries)
 
-▶ **Video:** https://www.youtube.com/watch?v=r6dkeZSgtYM (published 2027-02-19)
+▶ **Video:** https://www.youtube.com/watch?v=r6dkeZSgtYM (published 2026-12-23)
 
 Your company changes its legal name, moves office, or switches the contact email, and now a hundred contracts and templates are out of date. Opening them one by one is slow, and a simple text search quietly misses text that Word has split into pieces. In this video we write a short Python script, using only the standard library, that replaces text in body, headers and footers across a whole folder of .docx files. It runs a dry run first, writes updated copies, never touches the originals, and keeps a CSV log of every change. The contracts are synthetic (generated with a fixed seed) so you can reproduce every number shown.
 
@@ -30,4 +30,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [python-docx documentation](https://python-docx.readthedocs.io/en/latest/)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.

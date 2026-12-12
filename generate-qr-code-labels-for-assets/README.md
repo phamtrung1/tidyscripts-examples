@@ -1,6 +1,6 @@
 # Generate QR Code Labels for Assets and Inventory from a Spreadsheet with Python
 
-▶ **Video:** https://www.youtube.com/watch?v=Zbu-3r9eC-0 (published 2027-03-01)
+▶ **Video:** https://www.youtube.com/watch?v=Zbu-3r9eC-0 (published 2026-12-24)
 
 Asset registers live in spreadsheets, but the stickers on the laptops, monitors and pallet jacks are usually typed by hand. In this video one Python script reads an asset spreadsheet, cleans the IDs, turns every ID into a QR code and lays the codes out on a 30-up label sheet as a PDF. The data is synthetic (fixed seed) so you can reproduce every number shown. The QR encoder in the demo is a small teaching implementation; the video explains its limits and when to use a maintained library instead.
 
@@ -29,4 +29,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [segno: maintained QR Code library for Python](https://segno.readthedocs.io/en/stable/)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for new Python office-automation tutorials every day.
