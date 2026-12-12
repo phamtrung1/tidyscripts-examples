@@ -1,6 +1,6 @@
 # Watch a Folder in Python and Process New Files Automatically (No Extra Libraries)
 
-▶ **Video:** https://www.youtube.com/watch?v=mrUi6gq9k6s (published 2027-04-06)
+▶ **Video:** https://www.youtube.com/watch?v=mrUi6gq9k6s (published 2027-02-26)
 
 Files keep arriving in a shared folder, and someone has to open each one, check it and file it away. In this video we write a small Python watcher that polls an inbox folder, waits until each file is completely written, then validates and sorts it: CSV and Excel files are checked for required columns, PDFs are counted, images get a thumbnail, duplicates and unknown types are rejected. Everything uses the standard library plus pandas, pypdf and Pillow. The sample files are synthetic (fixed seed) and every number on screen comes from a real run.
 
@@ -28,4 +28,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [Pillow: Image.thumbnail](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Image.thumbnail)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.

@@ -1,6 +1,6 @@
 # Categorize Expenses with Python: Turn Bank CSV Exports into a Spending Report
 
-▶ **Video:** https://www.youtube.com/watch?v=36wwq96OFuE (published 2027-02-16)
+▶ **Video:** https://www.youtube.com/watch?v=36wwq96OFuE (published 2027-01-25)
 
 Your bank and your credit card both let you download transactions as CSV, but the files never look the same, every coffee shop has a different store number in its name, and card payments show up twice. In this video we build a small pandas script that loads three months of checking and card exports, categorizes every transaction with a plain rules file you can edit in Excel, keeps transfers out of your spending, lists what it could not categorize so you can review it, and writes a three-sheet Excel workbook. The data is synthetic (generated with a fixed seed), so every number on screen is reproducible. This is a bookkeeping helper, not tax or financial advice.
 
@@ -33,4 +33,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [openpyxl documentation](https://openpyxl.readthedocs.io/en/stable/)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.

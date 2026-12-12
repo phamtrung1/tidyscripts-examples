@@ -1,6 +1,6 @@
 # Find Duplicate Files on Your Computer with Python (Safely — Nothing Gets Deleted)
 
-▶ **Video:** https://www.youtube.com/watch?v=-sDUSu9KdQE (published 2026-12-15)
+▶ **Video:** https://www.youtube.com/watch?v=-sDUSu9KdQE (published 2026-12-14)
 
 Shared drives and old laptop backups fill up with copies: 'Copy of report.pdf', 'final (1).xlsx', the same video in three folders. In this video we write a short Python script that finds files with identical content no matter what they are called, measures how much space they waste, and moves the extra copies into a review folder with a log, so nothing is deleted until you have looked. We also show why matching by file size alone gives false alarms. All files are generated placeholders, and every result on screen is the real output.
 
@@ -30,4 +30,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [Path.rglob](https://docs.python.org/3/library/pathlib.html#pathlib.Path.rglob)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.

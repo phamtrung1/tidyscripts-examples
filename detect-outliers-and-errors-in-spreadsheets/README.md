@@ -1,6 +1,6 @@
 # Find Errors in Excel with Python: Outliers, Duplicates and Broken Totals (pandas)
 
-▶ **Video:** https://www.youtube.com/watch?v=m6gBuwJc7GM (published 2027-02-05)
+▶ **Video:** https://www.youtube.com/watch?v=m6gBuwJc7GM (published 2027-01-18)
 
 A price with one zero too many, an invoice entered twice, a total with two digits swapped: these are the errors someone else always seems to spot first. In this video we write a short Python script with pandas and openpyxl that checks every row of an expense sheet against explicit rules, finds outliers per category with the median-based modified z-score, and writes a review copy with every suspicious row highlighted and explained. We also show why the classic z-score can miss outliers in small groups, why money must be compared with a tolerance, and what this kind of check cannot catch. The data is synthetic (fixed seed), so every result on screen is reproducible.
 
@@ -33,4 +33,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [Microsoft Support: SUM function](https://support.microsoft.com/en-us/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.

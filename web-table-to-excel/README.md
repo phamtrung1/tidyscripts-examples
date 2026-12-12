@@ -1,6 +1,6 @@
 # Download a Table from a Website into Excel with Python (pandas.read_html): Every Page
 
-▶ **Video:** https://www.youtube.com/watch?v=1_1RmOguifU (published 2027-02-19)
+▶ **Video:** https://www.youtube.com/watch?v=1_1RmOguifU (published 2027-01-27)
 
 Copying a table from a web page into Excel works once. When the table is split over several pages and you need it every month, Python does it better. In this video we use requests and pandas.read_html to download every page of a table, pick the right table out of several on the page, clean prices that contain dollar signs, footnote markers and dashes, and save a two-sheet Excel workbook with real numbers and dates. We hit three real gotchas on camera: a 403 Forbidden for Python's default client, read_html returning every table on the page including the menu, and a price column that is still text. To stay reproducible and polite, the demo reads a small test website running on this machine; every result on screen is the real output.
 
@@ -27,4 +27,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [pandas.to_numeric (errors='coerce')](https://pandas.pydata.org/docs/reference/api/pandas.to_numeric.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.

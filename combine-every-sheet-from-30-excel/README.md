@@ -1,6 +1,6 @@
 # Combine Every Sheet from 30 Excel Workbooks into One Table with Python
 
-▶ **Video:** https://www.youtube.com/watch?v=jOxIvSxmSH4 (published 2027-03-23)
+▶ **Video:** https://www.youtube.com/watch?v=jOxIvSxmSH4 (published 2027-02-17)
 
 Thirty branch workbooks, each with several sheets, different column names, and a few title rows in the way. In this video we write one short Python script with pandas that reads every sheet of every workbook, finds the real header row, standardizes the columns, skips the summary and empty tabs, and writes one master table. Then we check the result against the totals the workbooks state themselves. The data is synthetic (generated with a fixed seed) so you can reproduce every number shown.
 
@@ -28,4 +28,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [openpyxl documentation](https://openpyxl.readthedocs.io/en/stable/)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.

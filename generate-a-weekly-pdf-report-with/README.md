@@ -1,6 +1,6 @@
 # Generate a Weekly PDF Report with Charts in Python (pandas + fpdf2)
 
-▶ **Video:** https://www.youtube.com/watch?v=SFWBd-D5TQI (published 2027-01-19)
+▶ **Video:** https://www.youtube.com/watch?v=SFWBd-D5TQI (published 2027-01-06)
 
 If you send the same status report every Monday, the numbers change but the work does not. In this video we write a short Python script that reads an Excel export, picks the last complete week, calculates four headline numbers with week-over-week change, draws two charts, and lays everything out on a one-page PDF with fpdf2. Then we open the PDF again with pypdf to check what is inside it, and look at the real limits of the built-in PDF fonts. The data is synthetic (generated with a fixed seed), and every result on screen is the real output of the run.
 
@@ -31,4 +31,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [pypdf: extracting text](https://pypdf.readthedocs.io/en/stable/user/extract-text.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.

@@ -1,6 +1,6 @@
 # Schedule Python Scripts on Windows and Mac: Task Scheduler, cron and launchd
 
-▶ **Video:** https://www.youtube.com/watch?v=zqrR8oiQTjg (published 2027-01-15)
+▶ **Video:** https://www.youtube.com/watch?v=zqrR8oiQTjg (published 2027-01-04)
 
 You wrote a script that saves you time. Now it should run by itself, every weekday at 7:30, without you. In this video we schedule the same Python script three ways: Task Scheduler on Windows, cron, and launchd on a Mac. Most scheduled scripts fail for the same few reasons: the scheduler starts them in a different folder, with a bare environment and no terminal to show errors. So first we make the script schedule-safe with absolute paths, a log file, honest exit codes and a lock file, and we test it the way a scheduler would run it. All data is synthetic (fixed seed), and every output on screen comes from a real run.
 
@@ -34,4 +34,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [Python plistlib module](https://docs.python.org/3/library/plistlib.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.

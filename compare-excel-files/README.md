@@ -28,4 +28,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [openpyxl: PatternFill and cell styles](https://openpyxl.readthedocs.io/en/stable/styles.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.

@@ -1,6 +1,6 @@
 # Add Watermarks, Page Numbers and Stamps to PDFs with Python (pypdf + fpdf2)
 
-▶ **Video:** https://www.youtube.com/watch?v=zSUgz50hjUw (published 2027-04-02)
+▶ **Video:** https://www.youtube.com/watch?v=zSUgz50hjUw (published 2027-02-24)
 
 Contracts need a CONFIDENTIAL watermark, minutes need Page X of N, and invoices need a PAID or APPROVED stamp. Doing that file by file in a PDF editor is slow and easy to get wrong. In this video we write one short Python script with fpdf2 and pypdf that builds a transparent overlay for every page, merges it onto the original and processes a whole folder in one run. The PDFs are synthetic (generated with a fixed seed), and every number on screen comes from the real run.
 
@@ -27,4 +27,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [fpdf2: Transparency (local_context, fill_opacity)](https://py-pdf.github.io/fpdf2/Transparency.html)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.

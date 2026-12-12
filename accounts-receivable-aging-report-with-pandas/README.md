@@ -1,6 +1,6 @@
 # Accounts Receivable Aging Report (30/60/90 Days) with Python and pandas
 
-▶ **Video:** https://www.youtube.com/watch?v=f7ay9_kLvzQ (published 2027-03-09)
+▶ **Video:** https://www.youtube.com/watch?v=f7ay9_kLvzQ (published 2027-02-08)
 
 Every month-end, someone has to work out which customers are late and by how much. In this video we build an accounts receivable aging report in Python: load an invoice export, calculate open balances, sort every invoice into Current, 1-30, 31-60, 61-90 and 90+ day buckets with pandas, and write a formatted Excel workbook with a customer-by-bucket table. The invoice data is synthetic (generated with a fixed seed) so you can reproduce every number shown.
 
@@ -28,4 +28,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [openpyxl documentation](https://openpyxl.readthedocs.io/en/stable/)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.

@@ -1,6 +1,6 @@
 # Python Automation Setup for Beginners: Virtual Environments, Project Folders and Logging
 
-▶ **Video:** https://www.youtube.com/watch?v=bqvZa_k_1z0 (published 2027-02-09)
+▶ **Video:** https://www.youtube.com/watch?v=bqvZa_k_1z0 (published 2027-01-20)
 
 Most first automation scripts break for reasons that have nothing to do with the script: the wrong Python runs it, a package gets upgraded for another project, it is started from a different folder, or it fails while nobody is watching. In this video we set up a small toolkit once: a virtual environment per project, a pinned requirements file, a standard project folder created by a script, paths built from the script's own location, and logging to both the screen and a file. Then we run a small weekly report that uses all of it. The sample data is synthetic (generated with a fixed seed), and every output on screen is from the real run.
 
@@ -39,4 +39,4 @@ Every demo creates its own synthetic sample data, so you can run it safely in th
 - [Python environments in VS Code](https://code.visualstudio.com/docs/python/environments)
 
 ---
-More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Tuesday and Friday.
+More tutorials: [Tidy Scripts on YouTube](https://www.youtube.com/@tidyscripts) · Subscribe for a new Python office-automation video every Monday, Wednesday and Friday.
