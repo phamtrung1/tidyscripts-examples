@@ -1,6 +1,6 @@
 # Sort Photos into Folders by Date Taken (EXIF) with Python, with Undo
 
-▶ **Video:** https://www.youtube.com/watch?v=YPhIt9_rHdo (published 2026-12-25)
+▶ **Video:** https://www.youtube.com/watch?v=YPhIt9_rHdo (published 2026-12-13)
 
 A memory card dump or phone backup leaves hundreds of photos in one folder, and the file's modified date is useless because every copy or sync resets it. In this video we write a short Python script with Pillow that reads the date each photo was actually taken from its EXIF data, sorts the files into year and month folders, previews the plan first, never overwrites a file with the same name, and writes an undo log. The photos are tiny synthetic images generated with a fixed seed, so every number on screen is reproducible.
 

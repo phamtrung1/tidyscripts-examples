@@ -27,6 +27,7 @@ Then open any folder and follow its README.
 | 2026-12-04 | [Split One Big Excel File into a File per Customer with Python (pandas + openpyxl)](https://www.youtube.com/watch?v=46CuLfMa8es) | [`split-excel-by-customer/`](split-excel-by-customer/) |
 | 2026-12-08 | [Back Up Important Folders Automatically with Python: Snapshots, Verify and Restore](https://www.youtube.com/watch?v=Ec64lLlOTS8) | [`backup-folders/`](backup-folders/) |
 | 2026-12-11 | [Compare Two Excel Files and Highlight Every Change with Python (pandas + openpyxl)](https://www.youtube.com/watch?v=5WuTjZJFP-M) | [`compare-excel-files/`](compare-excel-files/) |
+| 2026-12-13 | [Sort Photos into Folders by Date Taken (EXIF) with Python, with Undo](https://www.youtube.com/watch?v=YPhIt9_rHdo) | [`sort-photos-into-folders-by-date/`](sort-photos-into-folders-by-date/) |
 | 2026-12-13 | Find Duplicate Files on Your Computer with Python (Safely — Nothing Gets Deleted) *(premieres 2026-12-13)* | [`find-duplicate-files/`](find-duplicate-files/) |
 | 2026-12-13 | VLOOKUP vs pandas merge: Join Spreadsheets Without Silent Errors (Python) *(premieres 2026-12-13)* | [`vlookup-vs-merge/`](vlookup-vs-merge/) |
 | 2026-12-14 | Turn a CSV into a Clean HTML Report You Can Email (Python, No Extra Libraries) *(premieres 2026-12-14)* | [`csv-to-html-report/`](csv-to-html-report/) |
@@ -64,7 +65,6 @@ Then open any folder and follow its README.
 | 2026-12-24 | Sales Commission Calculator in Python: Tiers, Caps and Excel Payout Report *(premieres 2026-12-24)* | [`sales-commission-calculator-with-tiers-and/`](sales-commission-calculator-with-tiers-and/) |
 | 2026-12-25 | Budget vs Actual Variance Report in Python with pandas (Excel Output) *(premieres 2026-12-25)* | [`budget-vs-actual-variance-report-with/`](budget-vs-actual-variance-report-with/) |
 | 2026-12-25 | Password-Protect and Encrypt PDFs in Bulk with Python (pypdf, AES-256) *(premieres 2026-12-25)* | [`password-protect-and-encrypt-pdfs-in/`](password-protect-and-encrypt-pdfs-in/) |
-| 2026-12-25 | Sort Photos into Folders by Date Taken (EXIF) with Python, with Undo *(premieres 2026-12-25)* | [`sort-photos-into-folders-by-date/`](sort-photos-into-folders-by-date/) |
 
 ## License
 
