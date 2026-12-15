@@ -28,11 +28,11 @@ Then open any folder and follow its README.
 | 2026-12-08 | [Back Up Important Folders Automatically with Python: Snapshots, Verify and Restore](https://www.youtube.com/watch?v=Ec64lLlOTS8) | [`backup-folders/`](backup-folders/) |
 | 2026-12-11 | [Compare Two Excel Files and Highlight Every Change with Python (pandas + openpyxl)](https://www.youtube.com/watch?v=5WuTjZJFP-M) | [`compare-excel-files/`](compare-excel-files/) |
 | 2026-12-13 | [Sort Photos into Folders by Date Taken (EXIF) with Python, with Undo](https://www.youtube.com/watch?v=YPhIt9_rHdo) | [`sort-photos-into-folders-by-date/`](sort-photos-into-folders-by-date/) |
-| 2026-12-13 | Find Duplicate Files on Your Computer with Python (Safely — Nothing Gets Deleted) *(premieres 2026-12-13)* | [`find-duplicate-files/`](find-duplicate-files/) |
-| 2026-12-13 | VLOOKUP vs pandas merge: Join Spreadsheets Without Silent Errors (Python) *(premieres 2026-12-13)* | [`vlookup-vs-merge/`](vlookup-vs-merge/) |
-| 2026-12-14 | Turn a CSV into a Clean HTML Report You Can Email (Python, No Extra Libraries) *(premieres 2026-12-14)* | [`csv-to-html-report/`](csv-to-html-report/) |
-| 2026-12-14 | Automate Excel Formatting with Python (openpyxl): Number Formats, Widths, Conditional Colours *(premieres 2026-12-14)* | [`excel-formatting/`](excel-formatting/) |
-| 2026-12-14 | Clean Messy Names, Phone Numbers and Emails with Python (pandas) — and Know What to Flag *(premieres 2026-12-14)* | [`clean-customer-data/`](clean-customer-data/) |
+| 2026-12-13 | [Find Duplicate Files on Your Computer with Python (Safely — Nothing Gets Deleted)](https://www.youtube.com/watch?v=-sDUSu9KdQE) | [`find-duplicate-files/`](find-duplicate-files/) |
+| 2026-12-13 | [VLOOKUP vs pandas merge: Join Spreadsheets Without Silent Errors (Python)](https://www.youtube.com/watch?v=HZtovgGmq1M) | [`vlookup-vs-merge/`](vlookup-vs-merge/) |
+| 2026-12-14 | [Turn a CSV into a Clean HTML Report You Can Email (Python, No Extra Libraries)](https://www.youtube.com/watch?v=t4Kb9k6EnkI) | [`csv-to-html-report/`](csv-to-html-report/) |
+| 2026-12-14 | [Automate Excel Formatting with Python (openpyxl): Number Formats, Widths, Conditional Colours](https://www.youtube.com/watch?v=ihLAAM-tgts) | [`excel-formatting/`](excel-formatting/) |
+| 2026-12-14 | [Clean Messy Names, Phone Numbers and Emails with Python (pandas) — and Know What to Flag](https://www.youtube.com/watch?v=wr0XFcxMk3Y) | [`clean-customer-data/`](clean-customer-data/) |
 | 2026-12-15 | Reconcile a Bank Statement Against Your Ledger with Python (pandas) — Find Every Difference *(premieres 2026-12-15)* | [`reconcile-bank-statement/`](reconcile-bank-statement/) |
 | 2026-12-15 | Check Hundreds of Links for Broken URLs Automatically with Python (requests) *(premieres 2026-12-15)* | [`check-broken-links/`](check-broken-links/) |
 | 2026-12-15 | Timesheets to Payroll with Python (pandas): Hours, Night Shifts and Weekly Overtime *(premieres 2026-12-15)* | [`timesheets-to-payroll/`](timesheets-to-payroll/) |
@@ -65,6 +65,9 @@ Then open any folder and follow its README.
 | 2026-12-24 | Sales Commission Calculator in Python: Tiers, Caps and Excel Payout Report *(premieres 2026-12-24)* | [`sales-commission-calculator-with-tiers-and/`](sales-commission-calculator-with-tiers-and/) |
 | 2026-12-25 | Budget vs Actual Variance Report in Python with pandas (Excel Output) *(premieres 2026-12-25)* | [`budget-vs-actual-variance-report-with/`](budget-vs-actual-variance-report-with/) |
 | 2026-12-25 | Password-Protect and Encrypt PDFs in Bulk with Python (pypdf, AES-256) *(premieres 2026-12-25)* | [`password-protect-and-encrypt-pdfs-in/`](password-protect-and-encrypt-pdfs-in/) |
+| 2026-12-25 | Compare Two Excel Files with Python: Find Added, Removed and Changed Rows *(premieres 2026-12-25)* | [`detect-changes-between-two-versions-of/`](detect-changes-between-two-versions-of/) |
+| 2026-12-26 | Add Dropdown Lists (Data Validation) to Excel Files with Python and openpyxl *(premieres 2026-12-26)* | [`add-dropdown-lists-to-excel-files/`](add-dropdown-lists-to-excel-files/) |
+| 2026-12-26 | Split a Full Name Column into First and Last Name Correctly in Python (pandas) *(premieres 2026-12-26)* | [`split-a-full-name-column-into/`](split-a-full-name-column-into/) |
 
 ## License
 
