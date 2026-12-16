@@ -33,9 +33,9 @@ Then open any folder and follow its README.
 | 2026-12-14 | [Turn a CSV into a Clean HTML Report You Can Email (Python, No Extra Libraries)](https://www.youtube.com/watch?v=t4Kb9k6EnkI) | [`csv-to-html-report/`](csv-to-html-report/) |
 | 2026-12-14 | [Automate Excel Formatting with Python (openpyxl): Number Formats, Widths, Conditional Colours](https://www.youtube.com/watch?v=ihLAAM-tgts) | [`excel-formatting/`](excel-formatting/) |
 | 2026-12-14 | [Clean Messy Names, Phone Numbers and Emails with Python (pandas) — and Know What to Flag](https://www.youtube.com/watch?v=wr0XFcxMk3Y) | [`clean-customer-data/`](clean-customer-data/) |
-| 2026-12-15 | Reconcile a Bank Statement Against Your Ledger with Python (pandas) — Find Every Difference *(premieres 2026-12-15)* | [`reconcile-bank-statement/`](reconcile-bank-statement/) |
-| 2026-12-15 | Check Hundreds of Links for Broken URLs Automatically with Python (requests) *(premieres 2026-12-15)* | [`check-broken-links/`](check-broken-links/) |
-| 2026-12-15 | Timesheets to Payroll with Python (pandas): Hours, Night Shifts and Weekly Overtime *(premieres 2026-12-15)* | [`timesheets-to-payroll/`](timesheets-to-payroll/) |
+| 2026-12-15 | [Reconcile a Bank Statement Against Your Ledger with Python (pandas) — Find Every Difference](https://www.youtube.com/watch?v=7L5OxUVfyo4) | [`reconcile-bank-statement/`](reconcile-bank-statement/) |
+| 2026-12-15 | [Check Hundreds of Links for Broken URLs Automatically with Python (requests)](https://www.youtube.com/watch?v=wzWZ4sbdgG0) | [`check-broken-links/`](check-broken-links/) |
+| 2026-12-15 | [Timesheets to Payroll with Python (pandas): Hours, Night Shifts and Weekly Overtime](https://www.youtube.com/watch?v=BCIsmDRyvBA) | [`timesheets-to-payroll/`](timesheets-to-payroll/) |
 | 2026-12-16 | Bulk Rename Files with Python: Dates, Numbering, Dry Run and Undo (pathlib) *(premieres 2026-12-16)* | [`bulk-rename-files/`](bulk-rename-files/) |
 | 2026-12-16 | Schedule Python Scripts on Windows and Mac: Task Scheduler, cron and launchd *(premieres 2026-12-16)* | [`schedule-python-scripts-on-windows-and/`](schedule-python-scripts-on-windows-and/) |
 | 2026-12-16 | Generate a Weekly PDF Report with Charts in Python (pandas + fpdf2) *(premieres 2026-12-16)* | [`generate-a-weekly-pdf-report-with/`](generate-a-weekly-pdf-report-with/) |
