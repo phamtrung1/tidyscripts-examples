@@ -36,9 +36,9 @@ Then open any folder and follow its README.
 | 2026-12-15 | [Reconcile a Bank Statement Against Your Ledger with Python (pandas) — Find Every Difference](https://www.youtube.com/watch?v=7L5OxUVfyo4) | [`reconcile-bank-statement/`](reconcile-bank-statement/) |
 | 2026-12-15 | [Check Hundreds of Links for Broken URLs Automatically with Python (requests)](https://www.youtube.com/watch?v=wzWZ4sbdgG0) | [`check-broken-links/`](check-broken-links/) |
 | 2026-12-15 | [Timesheets to Payroll with Python (pandas): Hours, Night Shifts and Weekly Overtime](https://www.youtube.com/watch?v=BCIsmDRyvBA) | [`timesheets-to-payroll/`](timesheets-to-payroll/) |
-| 2026-12-16 | Bulk Rename Files with Python: Dates, Numbering, Dry Run and Undo (pathlib) *(premieres 2026-12-16)* | [`bulk-rename-files/`](bulk-rename-files/) |
-| 2026-12-16 | Schedule Python Scripts on Windows and Mac: Task Scheduler, cron and launchd *(premieres 2026-12-16)* | [`schedule-python-scripts-on-windows-and/`](schedule-python-scripts-on-windows-and/) |
-| 2026-12-16 | Generate a Weekly PDF Report with Charts in Python (pandas + fpdf2) *(premieres 2026-12-16)* | [`generate-a-weekly-pdf-report-with/`](generate-a-weekly-pdf-report-with/) |
+| 2026-12-16 | [Bulk Rename Files with Python: Dates, Numbering, Dry Run and Undo (pathlib)](https://www.youtube.com/watch?v=I3JaSYOr6NM) | [`bulk-rename-files/`](bulk-rename-files/) |
+| 2026-12-16 | [Schedule Python Scripts on Windows and Mac: Task Scheduler, cron and launchd](https://www.youtube.com/watch?v=zqrR8oiQTjg) | [`schedule-python-scripts-on-windows-and/`](schedule-python-scripts-on-windows-and/) |
+| 2026-12-16 | [Generate a Weekly PDF Report with Charts in Python (pandas + fpdf2)](https://www.youtube.com/watch?v=SFWBd-D5TQI) | [`generate-a-weekly-pdf-report-with/`](generate-a-weekly-pdf-report-with/) |
 | 2026-12-17 | Fill PDF Forms Automatically from a Spreadsheet with Python (pypdf) *(premieres 2026-12-17)* | [`fill-pdf-forms-automatically-from-a/`](fill-pdf-forms-automatically-from-a/) |
 | 2026-12-17 | Generate 50 Word Documents from a Template with Python (No Word Needed) *(premieres 2026-12-17)* | [`generate-50-word-documents-from-a/`](generate-50-word-documents-from-a/) |
 | 2026-12-17 | Batch Resize Images in Python: Resize, Rename and Compress 240 Photos (Pillow) *(premieres 2026-12-17)* | [`convert-hundreds-of-images-in-one/`](convert-hundreds-of-images-in-one/) |
