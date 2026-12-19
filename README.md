@@ -43,9 +43,9 @@ Then open any folder and follow its README.
 | 2026-12-17 | [Generate 50 Word Documents from a Template with Python (No Word Needed)](https://www.youtube.com/watch?v=X_KO7Tf3fYo) | [`generate-50-word-documents-from-a/`](generate-50-word-documents-from-a/) |
 | 2026-12-17 | [Batch Resize Images in Python: Resize, Rename and Compress 240 Photos (Pillow)](https://www.youtube.com/watch?v=fJ2v39pKvpE) | [`convert-hundreds-of-images-in-one/`](convert-hundreds-of-images-in-one/) |
 | 2026-12-18 | [Inventory Low-Stock Alerts from a Spreadsheet with Python (pandas + openpyxl)](https://www.youtube.com/watch?v=ccPsPjPAPqU) | [`inventory-low-stock-alerts-from-a/`](inventory-low-stock-alerts-from-a/) |
-| 2026-12-18 | Find Errors in Excel with Python: Outliers, Duplicates and Broken Totals (pandas) *(premieres 2026-12-18)* | [`detect-outliers-and-errors-in-spreadsheets/`](detect-outliers-and-errors-in-spreadsheets/) |
-| 2026-12-18 | Python Automation Setup for Beginners: Virtual Environments, Project Folders and Logging *(premieres 2026-12-18)* | [`your-first-automation-toolkit-virtual-environments/`](your-first-automation-toolkit-virtual-environments/) |
-| 2026-12-19 | Download Email Attachments with Python: Sort Invoices from Your Inbox Automatically (IMAP) *(premieres 2026-12-19)* | [`read-and-sort-your-inbox-attachments/`](read-and-sort-your-inbox-attachments/) |
+| 2026-12-18 | [Find Errors in Excel with Python: Outliers, Duplicates and Broken Totals (pandas)](https://www.youtube.com/watch?v=m6gBuwJc7GM) | [`detect-outliers-and-errors-in-spreadsheets/`](detect-outliers-and-errors-in-spreadsheets/) |
+| 2026-12-18 | [Python Automation Setup for Beginners: Virtual Environments, Project Folders and Logging](https://www.youtube.com/watch?v=bqvZa_k_1z0) | [`your-first-automation-toolkit-virtual-environments/`](your-first-automation-toolkit-virtual-environments/) |
+| 2026-12-19 | [Download Email Attachments with Python: Sort Invoices from Your Inbox Automatically (IMAP)](https://www.youtube.com/watch?v=oWKAiGDAuS0) | [`read-and-sort-your-inbox-attachments/`](read-and-sort-your-inbox-attachments/) |
 | 2026-12-19 | Categorize Expenses with Python: Turn Bank CSV Exports into a Spending Report *(premieres 2026-12-19)* | [`track-expenses-categorize-bank-csv-exports/`](track-expenses-categorize-bank-csv-exports/) |
 | 2026-12-19 | Download a Table from a Website into Excel with Python (pandas.read_html): Every Page *(premieres 2026-12-19)* | [`web-table-to-excel/`](web-table-to-excel/) |
 | 2026-12-20 | Build an Excel Dashboard with Python: Pivot Tables, Charts and KPIs (pandas + openpyxl) *(premieres 2026-12-20)* | [`excel-dashboard/`](excel-dashboard/) |
@@ -68,6 +68,9 @@ Then open any folder and follow its README.
 | 2026-12-25 | Compare Two Excel Files with Python: Find Added, Removed and Changed Rows *(premieres 2026-12-25)* | [`detect-changes-between-two-versions-of/`](detect-changes-between-two-versions-of/) |
 | 2026-12-26 | Add Dropdown Lists (Data Validation) to Excel Files with Python and openpyxl *(premieres 2026-12-26)* | [`add-dropdown-lists-to-excel-files/`](add-dropdown-lists-to-excel-files/) |
 | 2026-12-26 | Split a Full Name Column into First and Last Name Correctly in Python (pandas) *(premieres 2026-12-26)* | [`split-a-full-name-column-into/`](split-a-full-name-column-into/) |
+| 2026-12-26 | Currency Conversion in pandas: Convert a Spreadsheet to USD with a Rates Table *(premieres 2026-12-26)* | [`convert-currencies-in-a-spreadsheet-with/`](convert-currencies-in-a-spreadsheet-with/) |
+| 2026-12-27 | Pandas: Split Comma Separated Values into Rows (explode a Survey Column) *(premieres 2026-12-27)* | [`explode-a-cell-with-multiple-values/`](explode-a-cell-with-multiple-values/) |
+| 2026-12-27 | pypdf Rotate Pages: Rotate, Reorder and Delete PDF Pages in Bulk *(premieres 2026-12-27)* | [`rotate-reorder-and-delete-pdf-pages/`](rotate-reorder-and-delete-pdf-pages/) |
 
 ## License
 
