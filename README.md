@@ -55,9 +55,9 @@ Then open any folder and follow its README.
 | 2026-12-21 | [Accounts Receivable Aging Report (30/60/90 Days) with Python and pandas](https://www.youtube.com/watch?v=f7ay9_kLvzQ) | [`accounts-receivable-aging-report-with-pandas/`](accounts-receivable-aging-report-with-pandas/) |
 | 2026-12-21 | [Unpivot a Wide Spreadsheet into a Tidy Table with pandas melt](https://www.youtube.com/watch?v=ErpZRnJpfsE) | [`unpivot-a-wide-spreadsheet-into-a/`](unpivot-a-wide-spreadsheet-into-a/) |
 | 2026-12-22 | [Archive Old Files into Monthly Zip Files with Python (zipfile, Safe and Verified)](https://www.youtube.com/watch?v=jNF5hTBV9tw) | [`archive-old-files-into-monthly-zip/`](archive-old-files-into-monthly-zip/) |
-| 2026-12-22 | JSON to Excel in Python: Flatten Nested Exports with pandas json_normalize *(premieres 2026-12-22)* | [`flatten-messy-json-exports-into-a/`](flatten-messy-json-exports-into-a/) |
-| 2026-12-22 | Combine Every Sheet from 30 Excel Workbooks into One Table with Python *(premieres 2026-12-22)* | [`combine-every-sheet-from-30-excel/`](combine-every-sheet-from-30-excel/) |
-| 2026-12-23 | Find and Replace Text Across 100 Word Documents with Python (Safely, No Extra Libraries) *(premieres 2026-12-23)* | [`find-and-replace-text-across-100/`](find-and-replace-text-across-100/) |
+| 2026-12-22 | [JSON to Excel in Python: Flatten Nested Exports with pandas json_normalize](https://www.youtube.com/watch?v=FXtyxSk_vkU) | [`flatten-messy-json-exports-into-a/`](flatten-messy-json-exports-into-a/) |
+| 2026-12-22 | [Combine Every Sheet from 30 Excel Workbooks into One Table with Python](https://www.youtube.com/watch?v=jOxIvSxmSH4) | [`combine-every-sheet-from-30-excel/`](combine-every-sheet-from-30-excel/) |
+| 2026-12-23 | [Find and Replace Text Across 100 Word Documents with Python (Safely, No Extra Libraries)](https://www.youtube.com/watch?v=r6dkeZSgtYM) | [`find-and-replace-text-across-100/`](find-and-replace-text-across-100/) |
 | 2026-12-23 | Compare Two Folders in Python and Copy Only What Changed (Safe Sync, Dry Run) *(premieres 2026-12-23)* | [`compare-two-folders-and-copy-only/`](compare-two-folders-and-copy-only/) |
 | 2026-12-23 | Add Watermarks, Page Numbers and Stamps to PDFs with Python (pypdf + fpdf2) *(premieres 2026-12-23)* | [`add-watermarks-page-numbers-and-stamps/`](add-watermarks-page-numbers-and-stamps/) |
 | 2026-12-24 | Watch a Folder in Python and Process New Files Automatically (No Extra Libraries) *(premieres 2026-12-24)* | [`watch-a-folder-and-process-new/`](watch-a-folder-and-process-new/) |
@@ -71,6 +71,12 @@ Then open any folder and follow its README.
 | 2026-12-26 | Currency Conversion in pandas: Convert a Spreadsheet to USD with a Rates Table *(premieres 2026-12-26)* | [`convert-currencies-in-a-spreadsheet-with/`](convert-currencies-in-a-spreadsheet-with/) |
 | 2026-12-27 | Pandas: Split Comma Separated Values into Rows (explode a Survey Column) *(premieres 2026-12-27)* | [`explode-a-cell-with-multiple-values/`](explode-a-cell-with-multiple-values/) |
 | 2026-12-27 | pypdf Rotate Pages: Rotate, Reorder and Delete PDF Pages in Bulk *(premieres 2026-12-27)* | [`rotate-reorder-and-delete-pdf-pages/`](rotate-reorder-and-delete-pdf-pages/) |
+| 2026-12-27 | Generate PDF Invoices from Excel with Python (fpdf2 + pandas) *(premieres 2026-12-27)* | [`create-professional-pdf-invoices-from-excel/`](create-professional-pdf-invoices-from-excel/) |
+| 2026-12-28 | Match Payments to Invoices Automatically with Python (Fuzzy Matching) *(premieres 2026-12-28)* | [`match-payments-to-invoices-automatically-with/`](match-payments-to-invoices-automatically-with/) |
+| 2026-12-28 | Fill Down Blank Cells in Merged-Cell Excel Reports with Python (pandas ffill) *(premieres 2026-12-28)* | [`fill-down-blank-cells-in-merged/`](fill-down-blank-cells-in-merged/) |
+| 2026-12-28 | Delete Old Files with Python: Clean Up Temp and Log Files Safely (Dry Run + Log) *(premieres 2026-12-28)* | [`clean-up-old-temp-and-log/`](clean-up-old-temp-and-log/) |
+| 2026-12-29 | Images to PDF with Python: Combine Receipt Photos and Scans into One PDF (Pillow) *(premieres 2026-12-29)* | [`convert-images-to-a-single-pdf/`](convert-images-to-a-single-pdf/) |
+| 2026-12-29 | Amortization Schedule in Python: Build a Loan Table and Verify It Against Excel PMT *(premieres 2026-12-29)* | [`loan-amortization-schedule-in-python/`](loan-amortization-schedule-in-python/) |
 
 ## License
 
