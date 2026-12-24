@@ -58,9 +58,9 @@ Then open any folder and follow its README.
 | 2026-12-22 | [JSON to Excel in Python: Flatten Nested Exports with pandas json_normalize](https://www.youtube.com/watch?v=FXtyxSk_vkU) | [`flatten-messy-json-exports-into-a/`](flatten-messy-json-exports-into-a/) |
 | 2026-12-22 | [Combine Every Sheet from 30 Excel Workbooks into One Table with Python](https://www.youtube.com/watch?v=jOxIvSxmSH4) | [`combine-every-sheet-from-30-excel/`](combine-every-sheet-from-30-excel/) |
 | 2026-12-23 | [Find and Replace Text Across 100 Word Documents with Python (Safely, No Extra Libraries)](https://www.youtube.com/watch?v=r6dkeZSgtYM) | [`find-and-replace-text-across-100/`](find-and-replace-text-across-100/) |
-| 2026-12-23 | Compare Two Folders in Python and Copy Only What Changed (Safe Sync, Dry Run) *(premieres 2026-12-23)* | [`compare-two-folders-and-copy-only/`](compare-two-folders-and-copy-only/) |
-| 2026-12-23 | Add Watermarks, Page Numbers and Stamps to PDFs with Python (pypdf + fpdf2) *(premieres 2026-12-23)* | [`add-watermarks-page-numbers-and-stamps/`](add-watermarks-page-numbers-and-stamps/) |
-| 2026-12-24 | Watch a Folder in Python and Process New Files Automatically (No Extra Libraries) *(premieres 2026-12-24)* | [`watch-a-folder-and-process-new/`](watch-a-folder-and-process-new/) |
+| 2026-12-23 | [Compare Two Folders in Python and Copy Only What Changed (Safe Sync, Dry Run)](https://www.youtube.com/watch?v=1kgc2nwOqFI) | [`compare-two-folders-and-copy-only/`](compare-two-folders-and-copy-only/) |
+| 2026-12-23 | [Add Watermarks, Page Numbers and Stamps to PDFs with Python (pypdf + fpdf2)](https://www.youtube.com/watch?v=zSUgz50hjUw) | [`add-watermarks-page-numbers-and-stamps/`](add-watermarks-page-numbers-and-stamps/) |
+| 2026-12-24 | [Watch a Folder in Python and Process New Files Automatically (No Extra Libraries)](https://www.youtube.com/watch?v=mrUi6gq9k6s) | [`watch-a-folder-and-process-new/`](watch-a-folder-and-process-new/) |
 | 2026-12-24 | Generate QR Code Labels for Assets and Inventory from a Spreadsheet with Python *(premieres 2026-12-24)* | [`generate-qr-code-labels-for-assets/`](generate-qr-code-labels-for-assets/) |
 | 2026-12-24 | Sales Commission Calculator in Python: Tiers, Caps and Excel Payout Report *(premieres 2026-12-24)* | [`sales-commission-calculator-with-tiers-and/`](sales-commission-calculator-with-tiers-and/) |
 | 2026-12-25 | Budget vs Actual Variance Report in Python with pandas (Excel Output) *(premieres 2026-12-25)* | [`budget-vs-actual-variance-report-with/`](budget-vs-actual-variance-report-with/) |
