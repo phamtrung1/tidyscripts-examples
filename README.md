@@ -61,9 +61,9 @@ Then open any folder and follow its README.
 | 2026-12-23 | [Compare Two Folders in Python and Copy Only What Changed (Safe Sync, Dry Run)](https://www.youtube.com/watch?v=1kgc2nwOqFI) | [`compare-two-folders-and-copy-only/`](compare-two-folders-and-copy-only/) |
 | 2026-12-23 | [Add Watermarks, Page Numbers and Stamps to PDFs with Python (pypdf + fpdf2)](https://www.youtube.com/watch?v=zSUgz50hjUw) | [`add-watermarks-page-numbers-and-stamps/`](add-watermarks-page-numbers-and-stamps/) |
 | 2026-12-24 | [Watch a Folder in Python and Process New Files Automatically (No Extra Libraries)](https://www.youtube.com/watch?v=mrUi6gq9k6s) | [`watch-a-folder-and-process-new/`](watch-a-folder-and-process-new/) |
-| 2026-12-24 | Generate QR Code Labels for Assets and Inventory from a Spreadsheet with Python *(premieres 2026-12-24)* | [`generate-qr-code-labels-for-assets/`](generate-qr-code-labels-for-assets/) |
-| 2026-12-24 | Sales Commission Calculator in Python: Tiers, Caps and Excel Payout Report *(premieres 2026-12-24)* | [`sales-commission-calculator-with-tiers-and/`](sales-commission-calculator-with-tiers-and/) |
-| 2026-12-25 | Budget vs Actual Variance Report in Python with pandas (Excel Output) *(premieres 2026-12-25)* | [`budget-vs-actual-variance-report-with/`](budget-vs-actual-variance-report-with/) |
+| 2026-12-24 | [Generate QR Code Labels for Assets and Inventory from a Spreadsheet with Python](https://www.youtube.com/watch?v=Zbu-3r9eC-0) | [`generate-qr-code-labels-for-assets/`](generate-qr-code-labels-for-assets/) |
+| 2026-12-24 | [Sales Commission Calculator in Python: Tiers, Caps and Excel Payout Report](https://www.youtube.com/watch?v=1z46LshJsKY) | [`sales-commission-calculator-with-tiers-and/`](sales-commission-calculator-with-tiers-and/) |
+| 2026-12-25 | [Budget vs Actual Variance Report in Python with pandas (Excel Output)](https://www.youtube.com/watch?v=Hj1f0A2OxKo) | [`budget-vs-actual-variance-report-with/`](budget-vs-actual-variance-report-with/) |
 | 2026-12-25 | Password-Protect and Encrypt PDFs in Bulk with Python (pypdf, AES-256) *(premieres 2026-12-25)* | [`password-protect-and-encrypt-pdfs-in/`](password-protect-and-encrypt-pdfs-in/) |
 | 2026-12-25 | Compare Two Excel Files with Python: Find Added, Removed and Changed Rows *(premieres 2026-12-25)* | [`detect-changes-between-two-versions-of/`](detect-changes-between-two-versions-of/) |
 | 2026-12-26 | Add Dropdown Lists (Data Validation) to Excel Files with Python and openpyxl *(premieres 2026-12-26)* | [`add-dropdown-lists-to-excel-files/`](add-dropdown-lists-to-excel-files/) |
@@ -77,6 +77,9 @@ Then open any folder and follow its README.
 | 2026-12-28 | Delete Old Files with Python: Clean Up Temp and Log Files Safely (Dry Run + Log) *(premieres 2026-12-28)* | [`clean-up-old-temp-and-log/`](clean-up-old-temp-and-log/) |
 | 2026-12-29 | Images to PDF with Python: Combine Receipt Photos and Scans into One PDF (Pillow) *(premieres 2026-12-29)* | [`convert-images-to-a-single-pdf/`](convert-images-to-a-single-pdf/) |
 | 2026-12-29 | Amortization Schedule in Python: Build a Loan Table and Verify It Against Excel PMT *(premieres 2026-12-29)* | [`loan-amortization-schedule-in-python/`](loan-amortization-schedule-in-python/) |
+| 2026-12-29 | API to Excel with Python: Pagination, Rate Limits and Retries (pandas) *(premieres 2026-12-29)* | [`call-a-rest-api-and-save/`](call-a-rest-api-and-save/) |
+| 2026-12-30 | Word Tables to Excel with Python: Extract Every Table from a .docx *(premieres 2026-12-30)* | [`read-every-table-from-a-word/`](read-every-table-from-a-word/) |
+| 2026-12-30 | Split a Multi-Invoice PDF into Separate Files by Invoice Number with Python (pypdf) *(premieres 2026-12-30)* | [`split-a-multi-invoice-pdf-into/`](split-a-multi-invoice-pdf-into/) |
 
 ## License
 
