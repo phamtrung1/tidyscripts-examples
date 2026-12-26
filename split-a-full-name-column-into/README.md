@@ -1,6 +1,6 @@
 # Split a Full Name Column into First and Last Name Correctly in Python (pandas)
 
-▶ **Video:** https://www.youtube.com/watch?v=hdc2PNXXfaU (published 2026-12-26)
+▶ **Video:** https://www.youtube.com/watch?v=v4mzB3byls0 (published 2026-12-26)
 
 A CRM export keeps every name in one column: some as 'King, Wei', some with Dr. in front, some in ALL CAPS, some with a PhD at the end. The popular one-liner, str.split on a space, gets 161 of 400 rows right in our test. In this video we build a short rule-based splitter in Python and pandas that handles comma order, middle names, titles, suffixes, credentials, surname particles like 'de la Cruz', stray spaces and shouting names, and flags single names for manual review. The data is synthetic (fixed seed) and comes with an answer key, so every accuracy number on screen is measured, not guessed.
 

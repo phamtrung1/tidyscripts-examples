@@ -64,9 +64,9 @@ Then open any folder and follow its README.
 | 2026-12-24 | [Generate QR Code Labels for Assets and Inventory from a Spreadsheet with Python](https://www.youtube.com/watch?v=Zbu-3r9eC-0) | [`generate-qr-code-labels-for-assets/`](generate-qr-code-labels-for-assets/) |
 | 2026-12-24 | [Sales Commission Calculator in Python: Tiers, Caps and Excel Payout Report](https://www.youtube.com/watch?v=1z46LshJsKY) | [`sales-commission-calculator-with-tiers-and/`](sales-commission-calculator-with-tiers-and/) |
 | 2026-12-25 | [Budget vs Actual Variance Report in Python with pandas (Excel Output)](https://www.youtube.com/watch?v=Hj1f0A2OxKo) | [`budget-vs-actual-variance-report-with/`](budget-vs-actual-variance-report-with/) |
-| 2026-12-25 | Password-Protect and Encrypt PDFs in Bulk with Python (pypdf, AES-256) *(premieres 2026-12-25)* | [`password-protect-and-encrypt-pdfs-in/`](password-protect-and-encrypt-pdfs-in/) |
-| 2026-12-25 | Compare Two Excel Files with Python: Find Added, Removed and Changed Rows *(premieres 2026-12-25)* | [`detect-changes-between-two-versions-of/`](detect-changes-between-two-versions-of/) |
-| 2026-12-26 | Add Dropdown Lists (Data Validation) to Excel Files with Python and openpyxl *(premieres 2026-12-26)* | [`add-dropdown-lists-to-excel-files/`](add-dropdown-lists-to-excel-files/) |
+| 2026-12-25 | [Password-Protect and Encrypt PDFs in Bulk with Python (pypdf, AES-256)](https://www.youtube.com/watch?v=Q_pErc9L70c) | [`password-protect-and-encrypt-pdfs-in/`](password-protect-and-encrypt-pdfs-in/) |
+| 2026-12-25 | [Compare Two Excel Files with Python: Find Added, Removed and Changed Rows](https://www.youtube.com/watch?v=LCJxoisb5MU) | [`detect-changes-between-two-versions-of/`](detect-changes-between-two-versions-of/) |
+| 2026-12-26 | [Add Dropdown Lists (Data Validation) to Excel Files with Python and openpyxl](https://www.youtube.com/watch?v=AJEOKTQCOLM) | [`add-dropdown-lists-to-excel-files/`](add-dropdown-lists-to-excel-files/) |
 | 2026-12-26 | Split a Full Name Column into First and Last Name Correctly in Python (pandas) *(premieres 2026-12-26)* | [`split-a-full-name-column-into/`](split-a-full-name-column-into/) |
 | 2026-12-26 | Currency Conversion in pandas: Convert a Spreadsheet to USD with a Rates Table *(premieres 2026-12-26)* | [`convert-currencies-in-a-spreadsheet-with/`](convert-currencies-in-a-spreadsheet-with/) |
 | 2026-12-27 | Pandas: Split Comma Separated Values into Rows (explode a Survey Column) *(premieres 2026-12-27)* | [`explode-a-cell-with-multiple-values/`](explode-a-cell-with-multiple-values/) |
@@ -80,6 +80,9 @@ Then open any folder and follow its README.
 | 2026-12-29 | API to Excel with Python: Pagination, Rate Limits and Retries (pandas) *(premieres 2026-12-29)* | [`call-a-rest-api-and-save/`](call-a-rest-api-and-save/) |
 | 2026-12-30 | Word Tables to Excel with Python: Extract Every Table from a .docx *(premieres 2026-12-30)* | [`read-every-table-from-a-word/`](read-every-table-from-a-word/) |
 | 2026-12-30 | Split a Multi-Invoice PDF into Separate Files by Invoice Number with Python (pypdf) *(premieres 2026-12-30)* | [`split-a-multi-invoice-pdf-into/`](split-a-multi-invoice-pdf-into/) |
+| 2026-12-30 | Compress Large PDFs with Python Before Emailing Them (pypdf + Pillow) *(premieres 2026-12-30)* | [`compress-large-pdfs-with-python-before/`](compress-large-pdfs-with-python-before/) |
+| 2026-12-31 | Python Regex Tutorial for Office Work: Extract IDs, Dates and Amounts *(premieres 2026-12-31)* | [`python-regex-for-office-workers-extract/`](python-regex-for-office-workers-extract/) |
+| 2026-12-31 | Generate Payslips with Python: PDF Payslips for Every Employee from One Spreadsheet *(premieres 2026-12-31)* | [`generate-payslips-as-pdfs-for-every/`](generate-payslips-as-pdfs-for-every/) |
 
 ## License
 
